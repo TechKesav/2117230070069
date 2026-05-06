@@ -1,0 +1,20 @@
+# IDE
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+
+# Maven
+target/
+.mvn/
+*.class
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Sensitive files
+application.properties
+*.properties
+!pom.xml
